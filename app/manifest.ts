@@ -1,0 +1,17 @@
+import type { MetadataRoute } from 'next';
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: 'FarmLink Prototype',
+    short_name: 'FarmLink',
+    description: 'A farm-to-hub demo by ENGTREP Group 8.',
+    start_url: '/',
+    display: 'standalone',
+    background_color: '#f8f6ef',
+    theme_color: '#173e2c',
+    icons: [
+      { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+  };
+}
